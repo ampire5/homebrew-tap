@@ -2,14 +2,14 @@ cask "loupe@edge" do
   # The latest builds that passed CI, not releases: main's, in the pre-release `edge`: arm64 on Apple Silicon, x86_64 on
   # Intel (macOS 26). Loupe's edge workflow rewrites the lines marked `# arm` and `# intel` after every build.
   on_arm do
-    version "0.6.0-0-g47994dc" # arm
-    sha256 "5624fa6d1ea644779976ce56936b3528428ca3b0610ad31a1b2437b5a74efb30" # arm
+    version "0.6.0-3-gb079784" # arm
+    sha256 "dc581a6ac151b1be6d55da7f48f07f678f6ccb86d16cc3aae9acda30957f8e8b" # arm
 
     url "https://github.com/ampire5/Loupe/releases/download/edge/Loupe-#{version}-macOS-arm64.zip"
   end
   on_intel do
-    version "0.6.0-0-g47994dc" # intel
-    sha256 "3ccff308a55096d52d8760e57810f60af2c3bb0e4e61fdbcef7c291fa9a56eb9" # intel
+    version "0.6.0-3-gb079784" # intel
+    sha256 "e7f13759674e216efe06fdc17b9f41512fcbf258f0a78152ccfa4873c2cae272" # intel
 
     url "https://github.com/ampire5/Loupe/releases/download/edge/Loupe-#{version}-macOS-x86_64.zip"
   end
