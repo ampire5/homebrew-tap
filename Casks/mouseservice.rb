@@ -1,6 +1,6 @@
 cask "mouseservice" do
-  version "0.5.0"
-  sha256 "97158912bf421820705cc9fafbc62dfdd2a79c50efec464b2f0773cd7033791d"
+  version "0.5.1"
+  sha256 "cc6c291a071670b28eec16082d72a96cf8b1cb883eea0b6e4e91d6bd4ba10f00"
 
   url "https://github.com/ampire5/MouseService/releases/download/v#{version}/MouseService-v#{version}-macOS-universal.zip"
   name "MouseService"
