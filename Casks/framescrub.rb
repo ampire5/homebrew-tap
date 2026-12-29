@@ -8,8 +8,8 @@ cask "framescrub" do
     url "https://github.com/ampire5/FrameScrub/releases/download/v#{version}/FrameScrub-v#{version}-macOS-arm64.zip"
   end
   on_intel do
-    version "0.7.0" # intel
-    sha256 "7bcf0f6e15d57ce1a9de4dcc8b61b0a393a1a0458525df8765ce1c1e02ab53bf" # intel
+    version "0.9.0" # intel
+    sha256 "b4551d94bd3732e4380d353567ca1bb5fb51c8e135f0e025e26c8869e37cf19b" # intel
 
     url "https://github.com/ampire5/FrameScrub/releases/download/v#{version}/FrameScrub-v#{version}-macOS-x86_64.zip"
   end
