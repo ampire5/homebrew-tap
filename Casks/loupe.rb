@@ -8,8 +8,8 @@ cask "loupe" do
     url "https://github.com/ampire5/Loupe/releases/download/v#{version}/Loupe-v#{version}-macOS-arm64.zip"
   end
   on_intel do
-    version "0.6.0" # intel
-    sha256 "2e92b5c1409b94e212ec2ade850610ae63bdaa484cfc32ed3e4f264b094102d0" # intel
+    version "0.8.0" # intel
+    sha256 "c88b975b89eb3b47ff7d73f353262297941aebebb4c3061c6f4fa6ade81e77fb" # intel
 
     url "https://github.com/ampire5/Loupe/releases/download/v#{version}/Loupe-v#{version}-macOS-x86_64.zip"
   end
